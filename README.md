@@ -20,7 +20,7 @@ Chaque mod a son propre dépôt, avec son code et l'historique de ses versions :
 | [emeraude-deconstruction](https://github.com/Endeau/emeraude-deconstruction) | 1.2.0 | Déconstruire bateaux et charrettes au marteau | serveur + joueurs |
 | [emeraude-construction](https://github.com/Endeau/emeraude-construction) | 1.0.0 | Retour arrière remet la pièce en position par défaut (rotation et accroche) | joueurs |
 | [emeraude-bucheron](https://github.com/Endeau/emeraude-bucheron) | 1.0.0 | Résine et graines garanties sur les grands arbres | serveur + joueurs (en test) |
-| [emeraude-faune](https://github.com/Endeau/emeraude-faune) | 1.2.0 | Butin réglable en config (lox, loups, poils de Fenris, œil de nain gris garanti), petits étoilés, lox étoilé teinté | serveur + joueurs |
+| [emeraude-faune](https://github.com/Endeau/emeraude-faune) | 1.2.1 | Butin réglable en config (lox, loups, poils de Fenris, œil de nain gris garanti), petits étoilés, lox étoilé teinté | serveur + joueurs |
 
 Chaque dépôt a son `README.md` (fonctionnement, réglages) et son `thunderstore/CHANGELOG.md` (détail des versions).
 
@@ -68,5 +68,6 @@ Un commit par version, dans le dépôt du mod. Toutes les sorties, dans l'ordre 
 | 28/11 | emeraude-coffres 1.4.1 : panneau des coffres fermé à 8 m au lieu de 4 m |
 | 30/11 | emeraude-faune 1.1.0 : œil de nain gris garanti |
 | 30/11 | emeraude-faune 1.2.0 : butin réglable par une liste en config |
+| 30/11 | emeraude-faune 1.2.1 : la liste de butin se relit vraiment à chaud sur le serveur |
 
 Pour une nouvelle version : un commit `<mod> <version> : <ce qui change>` dans le dépôt du mod, avec le détail dans le corps du message, et une ligne de plus ici.
