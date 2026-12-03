@@ -20,7 +20,7 @@ Chaque mod a son propre dépôt, avec son code et l'historique de ses versions :
 | [emeraude-deconstruction](https://github.com/Endeau/emeraude-deconstruction) | 1.2.0 | Déconstruire bateaux et charrettes au marteau | serveur + joueurs |
 | [emeraude-construction](https://github.com/Endeau/emeraude-construction) | 1.0.0 | Retour arrière remet la pièce en position par défaut (rotation et accroche) | joueurs |
 | [emeraude-bucheron](https://github.com/Endeau/emeraude-bucheron) | 1.0.0 | Résine et graines garanties sur les grands arbres | serveur + joueurs (en test) |
-| [emeraude-faune](https://github.com/Endeau/emeraude-faune) | 1.2.1 | Butin réglable en config (lox, loups, poils de Fenris, œil de nain gris garanti), petits étoilés, lox étoilé teinté | serveur + joueurs |
+| [emeraude-faune](https://github.com/Endeau/emeraude-faune) | 1.3.0 | Butin réglable en config (lox, loups, poils de Fenris, œil de nain gris garanti), petits étoilés, lox étoilé teinté, jeton de prime en fer revendu 50 pièces | serveur + joueurs |
 | [emeraude-combat](https://github.com/Endeau/emeraude-combat) | 1.1.0 | Un chiffre de dégâts par type sur les créatures, chacun dans sa couleur ; la pénalité de vitesse de l'équipement ne coûte plus de stamina | joueurs |
 
 Chaque dépôt a son `README.md` (fonctionnement, réglages) et son `thunderstore/CHANGELOG.md` (détail des versions).
@@ -72,5 +72,6 @@ Un commit par version, dans le dépôt du mod. Toutes les sorties, dans l'ordre 
 | 30/11 | emeraude-faune 1.2.1 : la liste de butin se relit vraiment à chaud sur le serveur |
 | 01/12 | emeraude-combat 1.0.0 : un chiffre de dégâts par type sur les créatures |
 | 02/12 | emeraude-combat 1.1.0 : la pénalité de vitesse de l'équipement ne coûte plus de stamina |
+| 03/12 | emeraude-faune 1.3.0 : prix de revente réglables, jeton de prime en fer à 50 pièces |
 
 Pour une nouvelle version : un commit `<mod> <version> : <ce qui change>` dans le dépôt du mod, avec le détail dans le corps du message, et une ligne de plus ici.
