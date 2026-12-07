@@ -18,10 +18,10 @@ Chaque mod a son propre dépôt, avec son code et l'historique de ses versions :
 | [emeraude-repos](https://github.com/Endeau/emeraude-repos) | 1.0.0 | Buff Reposé 1,5 fois plus long | joueurs |
 | [emeraude-minerais](https://github.com/Endeau/emeraude-minerais) | 1.1.0 | Compteurs de minerai par joueur pour le classement Discord | serveur + joueurs |
 | [emeraude-deconstruction](https://github.com/Endeau/emeraude-deconstruction) | 1.2.0 | Déconstruire bateaux et charrettes au marteau | serveur + joueurs |
-| [emeraude-construction](https://github.com/Endeau/emeraude-construction) | 1.0.0 | Retour arrière remet la pièce en position par défaut (rotation et accroche) | joueurs |
+| [emeraude-construction](https://github.com/Endeau/emeraude-construction) | 1.1.0 | Retour arrière remet la pièce en position par défaut (rotation et accroche) ; lumières au charbon, Q éteint ou rallume les feux du marteau | joueurs |
 | [emeraude-bucheron](https://github.com/Endeau/emeraude-bucheron) | 1.0.0 | Résine et graines garanties sur les grands arbres | serveur + joueurs (en test) |
-| [emeraude-faune](https://github.com/Endeau/emeraude-faune) | 1.5.0 | Butin réglable en config (lox, loups, poils de Fenris, œil de nain gris garanti), petits étoilés, lox étoilé teinté, jeton de prime en fer revendu 50 pièces, cages de pêche sans restriction de biome, une tentative toutes les 5 minutes avec une chance sur deux | serveur + joueurs |
-| [emeraude-combat](https://github.com/Endeau/emeraude-combat) | 1.1.0 | Un chiffre de dégâts par type sur les créatures, chacun dans sa couleur ; la pénalité de vitesse de l'équipement ne coûte plus de stamina | joueurs |
+| [emeraude-faune](https://github.com/Endeau/emeraude-faune) | 1.5.1 | Butin réglable en config (lox, loups, poils de Fenris, œil de nain gris garanti), petits étoilés, lox étoilé teinté, jeton de prime en fer revendu 50 pièces, cages de pêche sans restriction de biome, une tentative toutes les 5 minutes avec une chance sur deux | serveur + joueurs |
+| [emeraude-combat](https://github.com/Endeau/emeraude-combat) | 1.2.0 | Un chiffre de dégâts par type sur les créatures, chacun dans sa couleur ; la pénalité de vitesse de l'équipement ne coûte plus de stamina ; moins de recul en parade et en blocage | joueurs |
 
 Chaque dépôt a son `README.md` (fonctionnement, réglages) et son `thunderstore/CHANGELOG.md` (détail des versions).
 
@@ -75,5 +75,8 @@ Un commit par version, dans le dépôt du mod. Toutes les sorties, dans l'ordre 
 | 03/12 | emeraude-faune 1.3.0 : prix de revente réglables, jeton de prime en fer à 50 pièces |
 | 04/12 | emeraude-faune 1.4.0 : les cages de Fish Attractor attrapent tout poisson de leur appât |
 | 05/12 | emeraude-faune 1.5.0 : cages de pêche toutes les 5 minutes, une chance sur deux, rattrapage des tentatives manquées |
+| 07/12 | emeraude-construction 1.1.0 : lumières au charbon, Q éteint ou rallume les feux du marteau |
+| 07/12 | emeraude-combat 1.2.0 : moins de recul en parade et en blocage |
+| 07/12 | emeraude-faune 1.5.1 : les cages ne restent plus bloquées après un redémarrage |
 
 Pour une nouvelle version : un commit `<mod> <version> : <ce qui change>` dans le dépôt du mod, avec le détail dans le corps du message, et une ligne de plus ici.
