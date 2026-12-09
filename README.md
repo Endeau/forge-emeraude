@@ -14,13 +14,14 @@ Chaque mod a son propre dépôt, avec son code et l'historique de ses versions :
 | [emeraude-prestige](https://github.com/Endeau/emeraude-prestige) | 1.0.1 | Les monstres ignorent un joueur dont l'armure a un biome d'avance | serveur + joueurs |
 | [emeraude-coffres](https://github.com/Endeau/emeraude-coffres) | 1.4.1 | Complète Craft From Containers : ingrédients au choix, x10 / Tout, portée imposée par le serveur, panneau ouvert jusqu'à 8 m | serveur + joueurs |
 | [emeraude-bois-resine](https://github.com/Endeau/emeraude-bois-resine) | 1.4.0 | Pièces en bois résiné qui ne s'usent plus à la pluie | serveur + joueurs |
-| [emeraude-montures](https://github.com/Endeau/emeraude-montures) | 1.1.0 | Réglages de Mount Up Restored : montures permises, vie, caméra | serveur + joueurs |
+| [emeraude-montures](https://github.com/Endeau/emeraude-montures) | 1.2.0 | Réglages de Mount Up Restored : montures permises (drake compris), vie, caméra | serveur + joueurs |
 | [emeraude-repos](https://github.com/Endeau/emeraude-repos) | 1.0.0 | Buff Reposé 1,5 fois plus long | joueurs |
 | [emeraude-minerais](https://github.com/Endeau/emeraude-minerais) | 1.1.0 | Compteurs de minerai par joueur pour le classement Discord | serveur + joueurs |
 | [emeraude-deconstruction](https://github.com/Endeau/emeraude-deconstruction) | 1.2.0 | Déconstruire bateaux et charrettes au marteau | serveur + joueurs |
 | [emeraude-construction](https://github.com/Endeau/emeraude-construction) | 1.1.0 | Retour arrière remet la pièce en position par défaut (rotation et accroche) ; lumières au charbon, Q éteint ou rallume les feux du marteau | joueurs |
 | [emeraude-bucheron](https://github.com/Endeau/emeraude-bucheron) | 1.0.0 | Résine et graines garanties sur les grands arbres | serveur + joueurs (en test) |
-| [emeraude-faune](https://github.com/Endeau/emeraude-faune) | 1.5.1 | Butin réglable en config (lox, loups, poils de Fenris, œil de nain gris garanti), petits étoilés, lox étoilé teinté, jeton de prime en fer revendu 50 pièces, cages de pêche sans restriction de biome, une tentative toutes les 5 minutes avec une chance sur deux | serveur + joueurs |
+| [emeraude-faune](https://github.com/Endeau/emeraude-faune) | 1.6.0 | Drakes apprivoisables et montables ; Butin réglable en config (lox, loups, poils de Fenris, œil de nain gris garanti), petits étoilés, lox étoilé teinté, jeton de prime en fer revendu 50 pièces, cages de pêche sans restriction de biome, une tentative toutes les 5 minutes avec une chance sur deux | serveur + joueurs |
+| [emeraude-carte](https://github.com/Endeau/emeraude-carte) | 1.0.0 | Table de cartographie sans épingles, tous les portails visibles sur la carte | serveur + joueurs |
 | [emeraude-combat](https://github.com/Endeau/emeraude-combat) | 1.2.0 | Un chiffre de dégâts par type sur les créatures, chacun dans sa couleur ; la pénalité de vitesse de l'équipement ne coûte plus de stamina ; moins de recul en parade et en blocage | joueurs |
 
 Chaque dépôt a son `README.md` (fonctionnement, réglages) et son `thunderstore/CHANGELOG.md` (détail des versions).
@@ -80,3 +81,6 @@ Un commit par version, dans le dépôt du mod. Toutes les sorties, dans l'ordre 
 | 07/12 | emeraude-faune 1.5.1 : les cages ne restent plus bloquées après un redémarrage |
 
 Pour une nouvelle version : un commit `<mod> <version> : <ce qui change>` dans le dépôt du mod, avec le détail dans le corps du message, et une ligne de plus ici.
+| 09/12 | emeraude-carte 1.0.0 : table de cartographie sans épingles, portails visibles sur la carte |
+| 09/12 | emeraude-faune 1.6.0 : drakes apprivoisables et montables |
+| 09/12 | emeraude-montures 1.2.0 : le drake peut être monté |
