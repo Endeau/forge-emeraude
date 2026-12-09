@@ -79,8 +79,8 @@ Un commit par version, dans le dépôt du mod. Toutes les sorties, dans l'ordre 
 | 07/12 | emeraude-construction 1.1.0 : lumières au charbon, Q éteint ou rallume les feux du marteau |
 | 07/12 | emeraude-combat 1.2.0 : moins de recul en parade et en blocage |
 | 07/12 | emeraude-faune 1.5.1 : les cages ne restent plus bloquées après un redémarrage |
-
-Pour une nouvelle version : un commit `<mod> <version> : <ce qui change>` dans le dépôt du mod, avec le détail dans le corps du message, et une ligne de plus ici.
 | 09/12 | emeraude-carte 1.0.0 : table de cartographie sans épingles, portails visibles sur la carte |
 | 09/12 | emeraude-faune 1.6.0 : drakes apprivoisables et montables |
 | 09/12 | emeraude-montures 1.2.0 : le drake peut être monté |
+
+Pour une nouvelle version : un commit `<mod> <version> : <ce qui change>` dans le dépôt du mod, avec le détail dans le corps du message, et une ligne de plus ici.
