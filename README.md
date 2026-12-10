@@ -22,7 +22,7 @@ Chaque mod a son propre dépôt, avec son code et l'historique de ses versions :
 | [emeraude-bucheron](https://github.com/Endeau/emeraude-bucheron) | 1.0.0 | Résine et graines garanties sur les grands arbres | serveur + joueurs (en test) |
 | [emeraude-faune](https://github.com/Endeau/emeraude-faune) | 1.6.1 | Drakes apprivoisables et montables, ordres suis / reste / promène sur E, 10 fois plus de vie apprivoisés ; Butin réglable en config (lox, loups, poils de Fenris, œil de nain gris garanti), petits étoilés, lox étoilé teinté, jeton de prime en fer revendu 50 pièces, cages de pêche sans restriction de biome, une tentative toutes les 5 minutes avec une chance sur deux | serveur + joueurs |
 | [emeraude-carte](https://github.com/Endeau/emeraude-carte) | 1.0.0 | Table de cartographie sans épingles, tous les portails visibles sur la carte | serveur + joueurs |
-| [emeraude-combat](https://github.com/Endeau/emeraude-combat) | 1.2.0 | Un chiffre de dégâts par type sur les créatures, chacun dans sa couleur ; la pénalité de vitesse de l'équipement ne coûte plus de stamina ; moins de recul en parade et en blocage | joueurs |
+| [emeraude-combat](https://github.com/Endeau/emeraude-combat) | 1.3.0 | Un chiffre de dégâts par type sur les créatures, chacun dans sa couleur ; la pénalité de vitesse de l'équipement ne coûte plus de stamina ; moins de recul en parade et en blocage ; uniques d’Epic Loot au maximum | joueurs |
 
 Chaque dépôt a son `README.md` (fonctionnement, réglages) et son `thunderstore/CHANGELOG.md` (détail des versions).
 
