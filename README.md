@@ -20,7 +20,7 @@ Chaque mod a son propre dépôt, avec son code et l'historique de ses versions :
 | [emeraude-deconstruction](https://github.com/Endeau/emeraude-deconstruction) | 1.2.0 | Déconstruire bateaux et charrettes au marteau | serveur + joueurs |
 | [emeraude-construction](https://github.com/Endeau/emeraude-construction) | 1.1.0 | Retour arrière remet la pièce en position par défaut (rotation et accroche) ; lumières au charbon, Q éteint ou rallume les feux du marteau | joueurs |
 | [emeraude-bucheron](https://github.com/Endeau/emeraude-bucheron) | 1.0.0 | Résine et graines garanties sur les grands arbres | serveur + joueurs (en test) |
-| [emeraude-faune](https://github.com/Endeau/emeraude-faune) | 1.6.1 | Drakes apprivoisables et montables, ordres suis / reste / promène sur E, 10 fois plus de vie apprivoisés ; Butin réglable en config (lox, loups, poils de Fenris, œil de nain gris garanti), petits étoilés, lox étoilé teinté, jeton de prime en fer revendu 50 pièces, cages de pêche sans restriction de biome, une tentative toutes les 5 minutes avec une chance sur deux | serveur + joueurs |
+| [emeraude-faune](https://github.com/Endeau/emeraude-faune) | 1.7.0 | Lord Reto et les lieux de Dyrnwyn (fragments, monument, murs) reviennent après 2 h, fragments ordinaires ; drakes apprivoisables et montables, ordres suis / reste / promène sur E, 10 fois plus de vie apprivoisés ; Butin réglable en config (lox, loups, poils de Fenris, œil de nain gris garanti), petits étoilés, lox étoilé teinté, jeton de prime en fer revendu 50 pièces, cages de pêche sans restriction de biome, une tentative toutes les 5 minutes avec une chance sur deux | serveur + joueurs |
 | [emeraude-carte](https://github.com/Endeau/emeraude-carte) | 1.0.0 | Table de cartographie sans épingles, tous les portails visibles sur la carte | serveur + joueurs |
 | [emeraude-combat](https://github.com/Endeau/emeraude-combat) | 1.3.0 | Un chiffre de dégâts par type sur les créatures, chacun dans sa couleur ; la pénalité de vitesse de l'équipement ne coûte plus de stamina ; moins de recul en parade et en blocage ; uniques d’Epic Loot au maximum | joueurs |
 
@@ -86,3 +86,4 @@ Un commit par version, dans le dépôt du mod. Toutes les sorties, dans l'ordre 
 | 10/12 | emeraude-combat 1.3.0 : les uniques d'Epic Loot ont tous leurs effets au maximum |
 
 Pour une nouvelle version : un commit `<mod> <version> : <ce qui change>` dans le dépôt du mod, avec le détail dans le corps du message, et une ligne de plus ici.
+| 10/12 | emeraude-faune 1.7.0 : Lord Reto et les lieux de Dyrnwyn reviennent après 2 h, fragments ordinaires, drakes jusqu’à 6 |
