@@ -83,5 +83,6 @@ Un commit par version, dans le dépôt du mod. Toutes les sorties, dans l'ordre 
 | 09/12 | emeraude-faune 1.6.0 : drakes apprivoisables et montables |
 | 09/12 | emeraude-faune 1.6.1 : ordres E pour les drakes, drake apprivoisé 10 fois plus solide |
 | 09/12 | emeraude-montures 1.2.0 : le drake peut être monté |
+| 10/12 | emeraude-combat 1.3.0 : les uniques d'Epic Loot ont tous leurs effets au maximum |
 
 Pour une nouvelle version : un commit `<mod> <version> : <ce qui change>` dans le dépôt du mod, avec le détail dans le corps du message, et une ligne de plus ici.
